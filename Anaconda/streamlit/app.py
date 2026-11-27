@@ -1,6 +1,8 @@
 import streamlit as st # type: ignore
 import time
 
+st.set_page_config(page_title="GitHub Copilot") 
+
 if "animation_played" not in st.session_state:
     st.session_state.animation_played = False
 
@@ -50,10 +52,7 @@ with st.sidebar:
         ["Github", "Copilot", "요금제 비교", "FAQ"]
     )
 
-
-st.set_page_config(page_title="GitHub Copilot")
-
-st.logo("source/copilot.png")
+# st.logo("source/copilot.png")
 
 st.image("source/copilot.png", width=400)
 type_header("GitHub Copilot")
