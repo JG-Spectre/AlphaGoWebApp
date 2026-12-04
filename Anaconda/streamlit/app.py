@@ -45,12 +45,12 @@ def type_subheader(text):
         placeholder.markdown(f"### {typed}")
         time.sleep(0.1)
 
-with st.sidebar:
-    st.title("GitHub Copilot 소개")
-    menu = st.radio(
-        "섹션 선택",
-        ["Github", "Copilot", "요금제 비교", "FAQ"]
-    )
+# with st.sidebar:
+#     st.title("GitHub Copilot 소개")
+#     menu = st.radio(
+#         "섹션 선택",
+#         ["Github", "Copilot", "요금제 비교", "FAQ"]
+#     )
 
 # st.logo("source/copilot.png")
 
@@ -59,7 +59,6 @@ type_header("GitHub Copilot")
 type_subheader("Imagination to Life.")
 type_text("프로그래밍에 새로운 **역사**를 쓰는 *AI 에이젼트*\n")
 
-st.write("GitHub")
 time.sleep(1)
 
 git_tab1, git_tab2, git_tab3 = st.tabs(["GitHub", "Copilot", "요금제 비교"])
@@ -69,10 +68,14 @@ with git_tab1:
     st.write("GitHub는 소프트웨어 개발자들의 필수 플랫폼이라고 불리는 웹사이트로, 소스 코드 관리와 버전 관리를 위한 Git 저장소를 호스팅하는 서비스입니다.")
     st.write("GitHub에선 개발자들이 협업하여 프로젝트를 진행할 수 있으며, 오픈 소스 프로젝트를 공유하고 기여할 수 있는 환경을 제공합니다.")
     st.write("또한, GitHub는 이슈 추적, 코드 리뷰, 프로젝트 관리 도구 등 다양한 기능을 제공하여 개발자들이 효율적으로 작업할 수 있도록 지원합니다.")
+    st.write("GitHub는 Microsoft에 인수되었으며, 전 세계적으로 수많은 개발자와 기업이 GitHub를 사용하여 소프트웨어 개발을 진행하고 있습니다.")
 
 with git_tab2:
     st.header("GitHub에서 만들어진 에이젼트, Copilot")
     st.write("GitHub Copilot은 AI 기반 코드 자동완성 도구입니다.")
+    st.write("Github Copilot은 OpenAI의 Codex 모델을 기반으로 하며, 개발자가 작성하는 코드의 맥락을 이해하고, 그에 맞는 코드를 제안합니다.")
+    st.write("개발자는 Copilot을 사용하여 코드 작성 속도를 높이고, 반복적인 작업을 줄이며, 새로운 아이디어를 탐색할 수 있습니다.")
+    st.write("Copilot은 다양한 프로그래밍 언어와 프레임워크를 지원하며, Visual Studio Code, Neovim, JetBrains IDE 등 여러 개발 환경에서 사용할 수 있습니다.")
 
 with git_tab3:
     st.header("요금제 비교") 
@@ -124,3 +127,8 @@ with feat_tab2:
 with feat_tab3:
     st.write("터미널에서 명령어를 물어보고 바로 실행할 수 있습니다.")
     st.write("코드의 상태를 진단하거나 수정을 요청해서 코드의 완성도를 높일 수 있습니다.")
+
+st.header("Visual Studio Code에서 GitHub Copilot 사용하기")
+st.write("Visual Studio Code에서 GitHub Copilot을 사용하려면, 먼저 Visual Studio Code를 설치하고, GitHub 계정으로 로그인해야 합니다.")
+st.write("그 후, Visual Studio Code의 확장 프로그램 마켓플레이스에서 'GitHub Copilot' 확장을 검색하여 설치합니다.")
+st.write("설치가 완료되면, Visual Studio Code에서 코드를 작성할 때 GitHub Copilot이 자동으로 코드 제안을 제공하며, 필요에 따라 제안을 수락하거나 수정할 수 있습니다.")
